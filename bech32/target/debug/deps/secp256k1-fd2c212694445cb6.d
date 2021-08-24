@@ -1,0 +1,12 @@
+/Users/orlovsky/Repositories/lnpbp/rust-lnpbp/bech32/target/debug/deps/secp256k1-fd2c212694445cb6.rmeta: /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/lib.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/macros.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/context.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/constants.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/ecdh.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/key.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/schnorrsig.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/recovery.rs
+
+/Users/orlovsky/Repositories/lnpbp/rust-lnpbp/bech32/target/debug/deps/secp256k1-fd2c212694445cb6.d: /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/lib.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/macros.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/context.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/constants.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/ecdh.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/key.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/schnorrsig.rs /Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/recovery.rs
+
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/lib.rs:
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/macros.rs:
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/context.rs:
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/constants.rs:
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/ecdh.rs:
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/key.rs:
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/schnorrsig.rs:
+/Users/orlovsky/.cargo/registry/src/github.com-1ecc6299db9ec823/secp256k1-0.20.3/src/recovery.rs:
